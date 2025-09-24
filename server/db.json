@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Học Redux Toolkit",
+      "completed": false,
+      "priority": "High"
+    },
+    {
+      "id": "2",
+      "taskName": "Làm bài tập IT104",
+      "completed": true,
+      "priority": "Medium"
+    },
+    {
+      "id": "3",
+      "taskName": "Ôn lại React",
+      "completed": false,
+      "priority": "Low"
+    },
+    {
+      "id": "61cf",
+      "taskName": "Học bài mới",
+      "completed": false,
+      "priority": "High"
+    }
+  ]
+}
